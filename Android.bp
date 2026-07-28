@@ -109,34 +109,6 @@ android_library {
     visibility: ["//visibility:private"],
 }
 
-// Used by MediaParser to implement media container files parsing.
-java_library {
-    name: "exoplayer-media_apex",
-    srcs: [
-        "tree_15dc86382f17a24a3e881e52e31a810c1ea44b49/library/decoder/src/main/java/**/*.java",
-        "tree_15dc86382f17a24a3e881e52e31a810c1ea44b49/library/extractor/src/main/java/**/*.java",
-        "tree_15dc86382f17a24a3e881e52e31a810c1ea44b49/library/common/src/main/java/**/*.java",
-    ],
-    sdk_version: "31", // Needs to be a prebuilt, so not "current".
-    apex_available: [
-        "com.android.media",
-        "//apex_available:platform",
-    ],
-    min_sdk_version: "23", // match with tree_15dc86382f17a24a3e881e52e31a810c1ea44b49/constants.gradle
-    libs: ["androidx.annotation_annotation"],
-    static_libs: [
-        "exoplayer-annotation_stubs",
-        "error_prone_annotations",
-        "guava",
-        "jsr305",
-    ],
-    jarjar_rules: "annotation-stripping-jarjar-rules.txt",
-    visibility: [
-        "//frameworks/base:__subpackages__",
-        "//packages/modules/Media/apex/framework",
-    ],
-}
-
 // Exposes the assets for testing MediaParser.
 android_library {
     name: "exoplayer-cts_media-test_assets",
