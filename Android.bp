@@ -109,38 +109,6 @@ android_library {
     visibility: ["//visibility:private"],
 }
 
-// Exposes the assets for testing MediaParser.
-android_library {
-    name: "exoplayer-cts_media-test_assets",
-    manifest: "tree_15dc86382f17a24a3e881e52e31a810c1ea44b49/library/extractor/src/main/AndroidManifest.xml",
-    srcs: [],
-    min_sdk_version: "23", // match with tree_15dc86382f17a24a3e881e52e31a810c1ea44b49/constants.gradle
-    visibility: ["//cts/tests/tests/mediaparser:__subpackages__"],
-    asset_dirs: ["tree_15dc86382f17a24a3e881e52e31a810c1ea44b49/testdata/src/test/assets/"],
-    // Do not compress media files.
-    aaptflags: [
-        "-0 .ac3",
-        "-0 .ac4",
-        "-0 .adts",
-        "-0 .amr",
-        "-0 .eac3",
-        "-0 .flac",
-        "-0 .flv",
-        "-0 .id3",
-        "-0 .mkv",
-        "-0 .mp3",
-        "-0 .mp4",
-        "-0 .mpg",
-        "-0 .ogg",
-        "-0 .opus",
-        "-0 .ps",
-        "-0 .rawcc",
-        "-0 .ts",
-        "-0 .wav",
-        "-0 .webm",
-    ],
-}
-
 // Compile dummy implementations of annotations used by exoplayer but not
 // present in the Android tree.
 java_library {
