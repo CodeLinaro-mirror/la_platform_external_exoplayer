@@ -50,7 +50,7 @@ android_library {
         "tree_8e57d3715f9092d5ec54ebe2e538f34bfcc34479/library/ui/src/main/res",
     ],
     sdk_version: "31", // Needs to be a prebuilt, so not "current".
-    min_sdk_version: "23", // match with tree_8e57d3715f9092d5ec54ebe2e538f34bfcc34479/constants.gradle
+    min_sdk_version: "24",
     libs: ["androidx.annotation_annotation"],
     static_libs: [
         "androidx.core_core",
@@ -89,7 +89,7 @@ android_library {
         "tree_8e57d3715f9092d5ec54ebe2e538f34bfcc34479/library/core/src/main/res",
     ],
     sdk_version: "31", // Needs to be a prebuilt, so not "current".
-    min_sdk_version: "23", // match with tree_8e57d3715f9092d5ec54ebe2e538f34bfcc34479/constants.gradle
+    min_sdk_version: "24", // match with tree_8e57d3715f9092d5ec54ebe2e538f34bfcc34479/constants.gradle
     libs: ["androidx.annotation_annotation"],
     static_libs: [
         "androidx.core_core",
